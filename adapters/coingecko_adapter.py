@@ -102,7 +102,7 @@ def infer_tags(symbol: str, name: str | None = None) -> list[str]:
         tags.append("launchpad")   
     if s in {"MF-ONE","ARMUSDCS","TCY",}:
         tags.append("yield-bearing")     
-    if s in {"2Z","KOGE","GPS","JELLYJELLY","BLESS","RAVE","SPACE"}:
+    if s in {"2Z","KOGE","GPS","JELLYJELLY","BLESS","RAVE","SPACE","XPIN","AB","ARX","RIVER",}:
         tags.append("binance alpha spotlight")   
     if s in {"FIGR_HELOC","WLFI","PAXG","XAUT","ONDO","USDY","EUTBL","BCAP","USYC","HASH","BUIDL",
     "JAAA","USTB","JTRSY","EUR","OUSG","KAU","ONYC","KAG","CARDS","PC0000031","STRCX","CRCLB","NVDAX",
@@ -127,7 +127,7 @@ def infer_tags(symbol: str, name: str | None = None) -> list[str]:
         tags.append("infra")
     if s in {"VVS","STON"}:
         tags.append("dex")
-    if s in {"BAS"}:
+    if s in {"BAS","GENIUS","TAU","BMT","FONQ"}:
         tags.append("analytics")
     if s in {"PCI"}:
         tags.append("e-commerce")            

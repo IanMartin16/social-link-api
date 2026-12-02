@@ -69,9 +69,13 @@ async def lifespan(app):
     )
 
     scheduler.add_job(
-        prune_asset_snapshot, 
-        CronTrigger(hour=4, minute=0), 
-        id="prune_asset_snapshot"
+        prune_asset_snapshot,
+        CronTrigger(hour=4, minute=0),
+        id="prune_asset_snapshot",
+        kwargs={"days": 35},          # ← retención explícita aquí
+        replace_existing=True,         # ← evita conflicto de id si reinicia
+        misfire_grace_time=3600,       # ← si estaba caído a las 4am, corre al volver
+        coalesce=True,
     )
 
     scheduler.start()

@@ -74,6 +74,14 @@ ALLOWED_SOCIAL_ASSETS = {
   "KUB", "BREV", "LUSD", "MEW", "OPAL", "INC", "MOODENG", "WKC", "OTFY", "SWARM",
   "AMERICA", "TGBP", "TCY", "CXO", "XP", "JETT", "MMT", "REKT", "SPACE", "XCH",
   "SIGN", "TORN", "EPIC", "BOB", "XRD", "DAG", "STEEM", "BORA", "CTR", "EV",
+  "EVAA", "MWC", "PYBOBO", "FIGHT", "NBISB", "XTEN", "SPLD", "NVDAON", "BOME", "KORUB",
+  "SFRXUSD", "BLKGRWON", "FDIT", "SPYB", "EUSD", "RSPCX", "BUCK", "FILQ-A", "CT", "PEOPLE",
+  "FELY", "TSLAON", "XAN", "CATI", "EUL", "ANTX", "MUON", "GCOIN", "SAI", "MLK",
+  "DEGEN", "REAL", "MVL", "POWR", "USDP", "HUNDRED", "YFSX", "TREAD", "MAG7XON", "ARRR",
+  "IOTX", "PREOPAI", "USDH", "ME", "SWFTC", "XT", "UMA", "YB", "NEIRO", "MONTRA",
+  "MEME", "TAC", "QANX", "BULLA", "SLVON", "USTC", "GIGGLE", "BCE", "ZEREBRO", "FLUX",
+  "VANA", "USUAL", "BNT", "PRO", "BRIDGE", "LON", "SBC", "SI", "SOGNI", "GAMA",
+  "CRED", "SLX", "BILL", "ANIME", "DUAL"
 }
 
 FALLBACK_ASSETS = ["BTC", "ETH", "USDT", "BNB", "USDC", "XRP", "SOL", "TRX", "FIGR_HELOC", "ZEC"]

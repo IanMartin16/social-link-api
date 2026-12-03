@@ -70,7 +70,7 @@ def infer_tags(symbol: str, name: str | None = None) -> list[str]:
     "USELESS","COCO","牛来","MARSCOIN","APEPE","TIBBIR","WIF","B","NPC","ZCAT","龙虾","LAPTOP","SHRUB",
     "ANSEM","ASTRO","BLUECHIP","FONE","AIX","ZZZ","FARTCOIN","MUBARAK","DACITY","EVMZONE","MHORSE","MELANIA",
     "TURBO","BAN","GOHOME","BRETT","GEKKO","SNEK","PNUT","LOBO","MOG","NEET","POPCAT","MEW","MOODENG",
-    "WKC","AMERICA","REKT"}:
+    "WKC","AMERICA","REKT","SI"}:
         tags.append("meme")
     if s in {"LINK", "UNI", "AAVE", "MKR", "HYPE", "PUMP","AERO","INJ","SKY","ETHFI","JUP","DEXE",
     "ASTER","MORPHO","AWETH","JST","NEXO","ENA","PUMP","CAKE","AERO","SUN","CRV","LDO","GNO","IOTA",
@@ -78,7 +78,7 @@ def infer_tags(symbol: str, name: str | None = None) -> list[str]:
     "BR","ZBCN","SAFO","SNX","MET","UP","RAM","EDGE","CHIP","REZ","DEBIT","ORCA","CPOOL","WELL","LUNA",
     "NXM","FLUID","SOSO","DYDX","RSR","KNTQ","ORE","RHEA","T","CAP","1INCH","NMR","VELO","BABY","MAG7.SSI",
     "BRZ","SUSHI","FLIP","TRB","BIM","DODO","ORBS","COINDEPO","GWEI","API3","LISTA","BAND","INC","MMT","TORN",
-    "EV"}:
+    "EV","EVAA","XTEN",}:
         tags.append("defi")
     if s in {"ENA", "USDT","USDC","DAI","PYUSD","USDE","USDG","USDS","USD1","RLUSD","USDD","U",
     "STABLE","RAIN","USDY","USDF","BFUSD","USDGO","ADI","USYC","A7A5","TUSD","USX","USD0","APYUSD",

@@ -62,7 +62,7 @@ def infer_tags(symbol: str, name: str | None = None) -> list[str]:
     "SUI","FTM","HBAR","CRO","ICP","APT","ALGO","XTZ","EGLD","ETC","KAS","XDC","FLR","TIA","LUNC",
     "NFT","BSV","MON","STX","CFX","XPL","ULTIMA","KAIA","IOTA","TEL","PRL","XCN","CHZ","XEC","A","OZO",
     "ZANO","PEAQ","S","MINA","AIOZ","PLUME","MOVR","KAVA","ROSE","ELF","NEX","PROS","NANO","MOVE","QTC",
-    "IRYS"}:
+    "IRYS","XMR"}:
         tags.append("layer1")
     if s in {"ARB","POL","OP","MNT","IMX","STRK","PROM","ZK","SOON","STAC","AZTEC"}:
         tags.append("layer2")    
@@ -96,7 +96,7 @@ def infer_tags(symbol: str, name: str | None = None) -> list[str]:
     "FOGO","ONG","VTHO","G","S","PROM","CORE","KII","PLUME","ZETA","MANTRA","ZK",
     "SUPER","QTUM","ONE","COTI","NEON","ZKC","ARK","SIC","ZIL","ONT","PROS","NES","METAL",
     "ASTR","ARIAX","MERL","CTC","CELO","ALT","POLYX","HEZ","CSPR","KUB","BREV","XP","XCH",
-    "SIGN","BOB","XRD","DAG","BORA","CTR","RITUAL"}:
+    "SIGN","BOB","XRD","DAG","BORA","CTR","RITUAL","XMR"}:
         tags.append("smart-contracts")
     if s in {"PONS","STONK","ZORA","PAIR","META","EDU","TOSHI"}:
         tags.append("launchpad")   

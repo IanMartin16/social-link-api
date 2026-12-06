@@ -52,9 +52,8 @@ async def _cached_trending():
     return await fetch_trending()                                       # ya cachea adentro
 
 async def _cached_fng():
-    raw = await cache.get_or_fetch(key="fng", fetch_fn=fetch_fear_greed, ttl_seconds=CACHE_TTL)
+    raw = await fetch_fear_greed()   # ya cachea adentro — SIN get_or_fetch
     return map_fear_greed_to_backdrop(raw)
-
 
 async def persist_snapshot() -> None:
     """Una captura completa: markets + trending + fng en un snapshot."""

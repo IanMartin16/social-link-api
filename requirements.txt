@@ -20,3 +20,5 @@ alembic>=1.13
 
 # Storage (MinIO)
 minio==7.2.3
+
+pyarrow==26.0.1

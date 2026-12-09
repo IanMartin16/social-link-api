@@ -96,7 +96,7 @@ def infer_tags(symbol: str, name: str | None = None) -> list[str]:
     "FOGO","ONG","VTHO","G","S","PROM","CORE","KII","PLUME","ZETA","MANTRA","ZK",
     "SUPER","QTUM","ONE","COTI","NEON","ZKC","ARK","SIC","ZIL","ONT","PROS","NES","METAL",
     "ASTR","ARIAX","MERL","CTC","CELO","ALT","POLYX","HEZ","CSPR","KUB","BREV","XP","XCH",
-    "SIGN","BOB","XRD","DAG","BORA","CTR","RITUAL","XMR"}:
+    "SIGN","BOB","XRD","DAG","BORA","CTR","RITUAL","XMR","QRL"}:
         tags.append("smart-contracts")
     if s in {"PONS","STONK","ZORA","PAIR","META","EDU","TOSHI"}:
         tags.append("launchpad")   

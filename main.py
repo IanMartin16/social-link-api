@@ -17,6 +17,7 @@ from apscheduler.schedulers.asyncio import AsyncIOScheduler
 from apscheduler.triggers.interval import IntervalTrigger
 from apscheduler.triggers.cron import CronTrigger
 from jobs.prune_job import prune_asset_snapshot
+from jobs.episode_archive import archive_closed_episodes
 
 
 from jobs.persistence_job import persist_snapshot
@@ -76,6 +77,12 @@ async def lifespan(app):
         replace_existing=True,         # ← evita conflicto de id si reinicia
         misfire_grace_time=3600,       # ← si estaba caído a las 4am, corre al volver
         coalesce=True,
+    )
+
+    scheduler.add_job(
+        archive_closed_episodes,
+        CronTrigger(day=1, hour=5),
+        id="episode_archive", replace_existing=True, misfire_grace_time=3600,
     )
 
     scheduler.start()

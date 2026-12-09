@@ -17,3 +17,6 @@ asyncpg>=0.30
 apscheduler>=3.10
 sqlalchemy[asyncio]
 alembic>=1.13
+
+# Storage (MinIO)
+minio==7.2.3

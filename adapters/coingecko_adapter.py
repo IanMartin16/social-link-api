@@ -62,7 +62,7 @@ def infer_tags(symbol: str, name: str | None = None) -> list[str]:
     "SUI","FTM","HBAR","CRO","ICP","APT","ALGO","XTZ","EGLD","ETC","KAS","XDC","FLR","TIA","LUNC",
     "NFT","BSV","MON","STX","CFX","XPL","ULTIMA","KAIA","IOTA","TEL","PRL","XCN","CHZ","XEC","A","OZO",
     "ZANO","PEAQ","S","MINA","AIOZ","PLUME","MOVR","KAVA","ROSE","ELF","NEX","PROS","NANO","MOVE","QTC",
-    "IRYS","XMR"}:
+    "IRYS","XMR","IRYS","WEMIX","DGB","CENT"}:
         tags.append("layer1")
     if s in {"ARB","POL","OP","MNT","IMX","STRK","PROM","ZK","SOON","STAC","AZTEC"}:
         tags.append("layer2")    
@@ -71,7 +71,8 @@ def infer_tags(symbol: str, name: str | None = None) -> list[str]:
     "ANSEM","ASTRO","BLUECHIP","FONE","AIX","ZZZ","FARTCOIN","MUBARAK","DACITY","EVMZONE","MHORSE","MELANIA",
     "TURBO","BAN","GOHOME","BRETT","GEKKO","SNEK","PNUT","LOBO","MOG","NEET","POPCAT","MEW","MOODENG",
     "WKC","AMERICA","REKT","SI","PYBOBO","BOME","PEOPLE","CATI","DEGEN","HUNDRED","ARRR","ME","NEIRO","MEME",
-    "BULLA","GIGGLE","ZEREBRO","SI","ANIME"}:
+    "BULLA","GIGGLE","ZEREBRO","SI","ANIME","CLAUDIA","HOODINU","YZY","UTYA","DACITY","EVMZONE","DOG",
+    "CHEEMS","ORDI","PURR","BIRB","MOOLAH","BANANAS31"}:
         tags.append("meme")
     if s in {"LINK", "UNI", "AAVE", "MKR", "HYPE", "PUMP","AERO","INJ","SKY","ETHFI","JUP","DEXE",
     "ASTER","MORPHO","AWETH","JST","NEXO","ENA","PUMP","CAKE","AERO","SUN","CRV","LDO","GNO","IOTA",
@@ -79,45 +80,53 @@ def infer_tags(symbol: str, name: str | None = None) -> list[str]:
     "BR","ZBCN","SAFO","SNX","MET","UP","RAM","EDGE","CHIP","REZ","DEBIT","ORCA","CPOOL","WELL","LUNA",
     "NXM","FLUID","SOSO","DYDX","RSR","KNTQ","ORE","RHEA","T","CAP","1INCH","NMR","VELO","BABY","MAG7.SSI",
     "BRZ","SUSHI","FLIP","TRB","BIM","DODO","ORBS","COINDEPO","GWEI","API3","LISTA","BAND","INC","MMT","TORN",
-    "EV","EVAA","XTEN","CT","SAI","TREAD","UMA","YB","TAC","USUAL","SLX"}:
+    "EV","EVAA","XTEN","CT","SAI","TREAD","UMA","YB","TAC","USUAL","SLX","SANC","QI","XDP","OSMO","OGN","AMP",
+    "ZEST","ANVL","AUTO","ZRX","GMX","MAGMA","YELLOW","HUMA","KEEP","ZBT","YFI","NOXO","XVS","BARD","DEEP",
+    "COW","O","SPK","FT","LCX","FOLKS","STONKBROKER","EARNUSD","GBPSAFO","HDX","AVNT","MNGO","SSV","NOW",}:
         tags.append("defi")
     if s in {"ENA", "USDT","USDC","DAI","PYUSD","USDE","USDG","USDS","USD1","RLUSD","USDD","U",
     "STABLE","RAIN","USDY","USDF","BFUSD","USDGO","ADI","USYC","A7A5","TUSD","USX","USD0","APYUSD",
     "YLDS","GHO","EURC","FDUSD","LAB","USDTB","APXUSD","SOFID","CRVUSD","REUSD","AUSD","USDAI","FRAX",
     "EURCV","GUSD","JPYSC","CASH","AVUSD","JPYC","OUSD","UUSD","FIDD","MUSD","PMUSD","MSUSD","XUSD",
     "JUPUSD","CHFAU","ZCHF","USN","PATHUSD","BUSD","YUSD","EURI","EURE","LUSD","TGBP","EUSD","BUCK",
-    "USDP","USDH","USTC","SBC"}:
+    "USDP","USDH","USTC","SBC","USDAT","DOLA","FRXUSD","USDA","FXUSD","USDSUI","LISUSD","TRUSD",
+    "FXSAVE","USDX","BRLV","USDON","CUSD","BOLD"}:
         tags.append("stablecoin")
     if s in {"XRP","LTC","BCH","XLM","OZA","AIAT","REQ","REAL","CRED"}:
         tags.append("payments")
     if s in {"ZEC","XMR","BDX","DASH","DCR","H","ZEN","RAIL","EPIC"}:
         tags.append("privacy") 
-    if s in {"BC","SHFL","GCOIN",}:
+    if s in {"BC","SHFL","GCOIN","FUN"}:
         tags.append("gambling")           
     if s in {"ETH","KAIA","NEO","FIRO","LSK","ZANO","HNT","BTR","PEAQ","NOCK","SOPH","IOST",
     "FOGO","ONG","VTHO","G","S","PROM","CORE","KII","PLUME","ZETA","MANTRA","ZK",
     "SUPER","QTUM","ONE","COTI","NEON","ZKC","ARK","SIC","ZIL","ONT","PROS","NES","METAL",
     "ASTR","ARIAX","MERL","CTC","CELO","ALT","POLYX","HEZ","CSPR","KUB","BREV","XP","XCH",
-    "SIGN","BOB","XRD","DAG","BORA","CTR","RITUAL","XMR","QRL","MWC","SPLD","QANX"}:
+    "SIGN","BOB","XRD","DAG","BORA","CTR","RITUAL","XMR","QRL","MWC","SPLD","QANX","GALA",
+    "LUMIA","MEGA","CKB","GNOT","KSM","SKL","NXPC","QRL","RON","ALEO","ORDER","GAS","BERA",
+    "FLOW","KTA","ABEY","APEX","ETN","GAL","LINEA","XPR","UNP","UMIA","ANYONE","SXT","RITUAL",
+    "NAORIS","XVG","FB"}:
         tags.append("smart-contracts")
     if s in {"PONS","STONK","ZORA","PAIR","META","EDU","TOSHI","MONTRA"}:
         tags.append("launchpad")   
     if s in {"MF-ONE","ARMUSDCS","TCY","SFRXUSD",}:
         tags.append("yield-bearing")     
     if s in {"2Z","KOGE","GPS","JELLYJELLY","BLESS","RAVE","SPACE","XPIN","AB","ARX","RIVER","FIGHT",
-    "BILL"}:
+    "BILL","AB","ARX","RIVER"}:
         tags.append("binance alpha spotlight")   
     if s in {"FIGR_HELOC","WLFI","PAXG","XAUT","ONDO","USDY","EUTBL","BCAP","USYC","HASH","BUIDL",
     "JAAA","USTB","JTRSY","EUR","OUSG","KAU","ONYC","KAG","CARDS","PC0000031","STRCX","CRCLB","NVDAX",
     "NVDAB","PC0000015","PC0000077","PC0000027","VBILL","ACRDX","BRSRV","STRCON","FIUSD","SOXLB","SPYON",
     "SECZ","QQQON","MHYPER","BNCB","CFG","OTFY","NBISB","NVDAON","KORUB","BLKGRWON","FDIT","SPYB","RSPCX",
-    "FILQ-A","TSLAON","ANTX","MUON","MAG7XON","SLVON","PRO"}:
+    "FILQ-A","TSLAON","ANTX","MUON","MAG7XON","SLVON","PRO","IXS","VEREM","MSTRX","ALFW","THBILL","SPCXB",
+    "CRCLON","GGBR","ASSET","ACRED","SNDKB","PC0000097","GOOGLB","CRCLX","INTCB","SPCXX","MTBILL","TSLAX",
+    "XAUM","MUB","QQQX","GOOGLX","IVVON","USTBL","PC0000033","NOPAL","PGOLD","SPYX","RNT","SHAREX"}:
         tags.append("rwa")            
-    if s in {"LINK","PYHT"}:
+    if s in {"LINK","PYHT","WIN","ON","XYO"}:
         tags.append("oracle")
-    if s in {"FWA","ENS","ID","SWFTC"}:
+    if s in {"FWA","ENS","ID","SWFTC","BLUR","ENJ",}:
         tags.append("nft")    
-    if s in {"SFP","TWT","ANTFUN","EXOD","TPT","MTX"}:
+    if s in {"SFP","TWT","ANTFUN","EXOD","TPT","MTX","UNT"}:
         tags.append("wallets")    
     if s in {"GRX","BTSE","BP","NKYC","BCE"}:
         tags.append("cex")    
@@ -126,10 +135,11 @@ def infer_tags(symbol: str, name: str | None = None) -> list[str]:
     "SCRT","ORBIO","UAI","AIOZ","SENT","SN51","GLM","Q","ATH","CANOPY","BNKR","FLOCK","PHALA","POD",
     "NEURAL","0G","WAL","ARKM","DATA","IO","RLC","ALLO","HOLO","SN4","QUBIC","US","AXIS","AIN","ZIG","IDOL",
     "FXNW","AIOT","VANTA","SN53","SN120","SN44","OPG","COAI","OPEN","ALCH","VR","AIPF","SWARM","IOTX","PREOPAI",
-    "FLUX","VANA","SOGNI"}:
+    "FLUX","VANA","SOGNI","CCD","ZIG","MAGIC","KLED","SAGA","LPT","DOS","KGEN","AUKI","NOS","ACU","TRUTH","SN64",
+    "TAG","AXIS","SKYAI","LA","XNY","MY","TFUEL","AIN","OCEAN","TSC","SURPLUS","SN110","CLANKER"}:
         tags.append("ai")    
     if s in {"GRAM","CC","GRT","QNT","HASH","FIL","ZRO","JASMY","SKR","CYS","SNT","RPL","CXO","XAN","BRIDGE",
-    "DUAL"}:
+    "DUAL","UMXM","ICNT","INIT","AT","PROVE"}:
         tags.append("infra")
     if s in {"VVS","STON","BNT","LON"}:
         tags.append("dex")
@@ -140,7 +150,7 @@ def infer_tags(symbol: str, name: str | None = None) -> list[str]:
     if s in {"OKB","LEO","CRO","BGB","KCS","WBT","HTX","GT","MX","MBG","HSK","XT"}:
         tags.append("exchange-token")
     if s in {"PI","IMX","AXS","APE","RLB","TAKE","ZYLO","POWER","ILV","SAND","GEOD","FORM","SUPER","BEAM",
-    "PC","$INF8","ARIA","NOT","DEP","LION","MPLX","MOCA","GAMA"}:
+    "PC","$INF8","ARIA","NOT","DEP","LION","MPLX","MOCA","GAMA","MANA","GMT","OMI","GOMINING","BABYDOGE"}:
         tags.append("gaming")                
     if s in {"BTC","PAXG","XAUT","BEAT"}:
         tags.append("store-of-value")

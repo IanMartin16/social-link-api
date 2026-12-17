@@ -112,17 +112,6 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-    
-@app.get("/internal/v1/basic-signals")
-async def basic_signals(
-    window: str = Query(default="1h"),
-    assets: str | None = Query(default=None),
-    limit: int = Query(default=20),
-):
-    asset_list = [s.strip().upper() for s in assets.split(",")] if assets else None
-    result = await get_basic_signals(window=window, assets=asset_list, limit=limit)
-    return result
-
 @app.get("/internal/v1/symbols")
 async def symbols(
     symbols: str | None = Query(default=None),
